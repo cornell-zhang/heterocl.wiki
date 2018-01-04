@@ -1,5 +1,5 @@
 Python API
-* [hcl](python_api)
+* [hcl](Python API)
   * hcl.var
   * hcl.placeholder
   * hcl.compute
