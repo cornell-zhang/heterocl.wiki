@@ -1,4 +1,4 @@
-# Minial Example for HeteroCL-MLIR
+# Minimal Example for HeteroCL-MLIR
 
 In this example, we will use general matrix multiplication (GEMM) to showcase the basic usage of HeteroCL.
 
